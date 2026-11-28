@@ -53,7 +53,7 @@
 			<destination>{8193ad3d-158e-4564-b748-3837c67ce365}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{73918eca-a590-42ad-b09f-25abd11b368e}</destination>
+			<destination>{cae2b6ce-9c5b-401f-a91e-2c6eea954998}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{cdd3165f-3fca-4070-bd5e-8c6372c292c0}" />
@@ -68,7 +68,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{55b970fc-31ff-43aa-a097-0609337742fe}">
 		<property name="volume">
-			<value>3</value>
+			<value>-2.5</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{3e158393-42b3-43b6-a963-f5099df87a17}</destination>
@@ -144,8 +144,14 @@
 	</object>
 	<object class="MixerBusFader" id="{233a9d18-d619-449c-8891-9ca288a649d8}" />
 	<object class="ThreeEQEffect" id="{f95b19e2-ea88-4ebe-aa9e-89315249f112}">
+		<property name="lowGain">
+			<value>7.5</value>
+		</property>
+		<property name="midGain">
+			<value>-5.5</value>
+		</property>
 		<property name="highGain">
-			<value>-23</value>
+			<value>-35</value>
 		</property>
 	</object>
 	<object class="SFXReverbEffect" id="{74241aea-87d0-486f-979f-dcb4559edcaf}">

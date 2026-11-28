@@ -24,7 +24,7 @@
 	<object class="MixerBusFader" id="{68741c7f-4338-4fb2-add2-dc1de8edb341}" />
 	<object class="MixerSend" id="{6903d546-bbd2-4d56-ade3-762b37902992}">
 		<property name="level">
-			<value>-8</value>
+			<value>9</value>
 		</property>
 		<property name="inputFormat">
 			<value>2</value>

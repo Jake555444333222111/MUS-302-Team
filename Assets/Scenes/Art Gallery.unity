@@ -1472,7 +1472,7 @@ MonoBehaviour:
       Data2: 1090665455
       Data3: -456401222
       Data4: -1897026835
-    Path: event:/test
+    Path: event:/Van Gogh/test
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 2
