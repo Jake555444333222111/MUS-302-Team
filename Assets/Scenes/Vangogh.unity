@@ -1374,7 +1374,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 170128676}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
   m_Name: 
@@ -1796,7 +1796,7 @@ MonoBehaviour:
   maximumDelay: 20
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 300
+  overrideMaxDistance: 180
 --- !u!1 &210410580
 GameObject:
   m_ObjectHideFlags: 0
@@ -3093,7 +3093,7 @@ MonoBehaviour:
   maximumDelay: 0.5
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 400
+  overrideMaxDistance: 500
 --- !u!1001 &394779645
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6319,7 +6319,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e8654be1893fa4a43a1d87d3d804518a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1319215739}
   m_SourcePrefab: {fileID: 100100000, guid: e8654be1893fa4a43a1d87d3d804518a, type: 3}
 --- !u!1 &755102877
 GameObject:
@@ -7103,7 +7106,7 @@ MonoBehaviour:
   maximumDelay: 0.3
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 40
+  overrideMaxDistance: 25
 --- !u!1001 &926103280
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7248,7 +7251,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5631149132940130480, guid: ca4a1d7eb49753d408ec7996efa8c010, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1932709766}
   m_SourcePrefab: {fileID: 100100000, guid: ca4a1d7eb49753d408ec7996efa8c010, type: 3}
 --- !u!1 &931738697 stripped
 GameObject:
@@ -7275,7 +7281,7 @@ MonoBehaviour:
       Data4: -1859976778
     Path: event:/Van Gogh/Squirrel
   minimumDelay: 2
-  maximumDelay: 10
+  maximumDelay: 4
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 10
@@ -7817,30 +7823,6 @@ MonoBehaviour:
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 40
---- !u!114 &1094855814
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1094855810}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
-  soundEvent:
-    Guid:
-      Data1: 784566227
-      Data2: 1275061955
-      Data3: 2063949221
-      Data4: -878691021
-    Path: event:/Wind Trees
-  minimumDelay: 10
-  maximumDelay: 20
-  overrideAttenuation: 1
-  overrideMinDistance: 1
-  overrideMaxDistance: 100
 --- !u!1 &1103905338
 GameObject:
   m_ObjectHideFlags: 0
@@ -8850,8 +8832,8 @@ MonoBehaviour:
       Data3: -1863548495
       Data4: -1859976778
     Path: event:/Van Gogh/Squirrel
-  minimumDelay: 15
-  maximumDelay: 15
+  minimumDelay: 2
+  maximumDelay: 7
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 20
@@ -8982,6 +8964,35 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1267660066}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1319215735 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e8654be1893fa4a43a1d87d3d804518a, type: 3}
+  m_PrefabInstance: {fileID: 751685186}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1319215739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1319215735}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 2135240407
+      Data2: 1297930933
+      Data3: -1863548495
+      Data4: -1859976778
+    Path: event:/Van Gogh/Squirrel
+  minimumDelay: 2
+  maximumDelay: 3
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 100
 --- !u!1 &1330909888
 GameObject:
   m_ObjectHideFlags: 0
@@ -9641,7 +9652,6 @@ GameObject:
   - component: {fileID: 1452435227}
   - component: {fileID: 1452435226}
   - component: {fileID: 1452435225}
-  - component: {fileID: 1452435229}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -9742,37 +9752,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 384.397, z: 0}
---- !u!114 &1452435229
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1452435224}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: -1
-  OverrideMaxDistance: -1
 --- !u!1 &1455261965
 GameObject:
   m_ObjectHideFlags: 0
@@ -10542,9 +10521,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1094855812}
-    - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1094855814}
   m_SourcePrefab: {fileID: 100100000, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
 --- !u!1001 &1707497372
 PrefabInstance:
@@ -11373,7 +11349,7 @@ MonoBehaviour:
   Params: []
   OverrideAttenuation: 1
   OverrideMinDistance: 1
-  OverrideMaxDistance: 10
+  OverrideMaxDistance: 7
 --- !u!1 &1767146409
 GameObject:
   m_ObjectHideFlags: 0
@@ -11745,7 +11721,7 @@ MonoBehaviour:
   maximumDelay: 0.3
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 40
+  overrideMaxDistance: 25
 --- !u!1001 &1808874002
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12543,28 +12519,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 1900903856}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: -1
-  OverrideMaxDistance: -1
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 1
+  maximumDelay: 2
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 300
 --- !u!1 &1902895518
 GameObject:
   m_ObjectHideFlags: 0
@@ -12677,6 +12646,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 86.427, z: 0}
+--- !u!1 &1932709761 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5631149132940130480, guid: ca4a1d7eb49753d408ec7996efa8c010, type: 3}
+  m_PrefabInstance: {fileID: 929071226}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1932709766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1932709761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: -1345271860
+      Data2: 1109700088
+      Data3: -1379240056
+      Data4: -1635901702
+    Path: event:/Van Gogh/Whitling
+  minimumDelay: 120
+  maximumDelay: 200
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 10
 --- !u!1001 &1936448951
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13600,7 +13598,7 @@ MonoBehaviour:
   maximumDelay: 60
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 150
+  overrideMaxDistance: 75
 --- !u!1001 &2122270770
 PrefabInstance:
   m_ObjectHideFlags: 0
