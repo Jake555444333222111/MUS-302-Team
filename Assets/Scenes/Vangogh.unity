@@ -1952,6 +1952,30 @@ MonoBehaviour:
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 150.1
+--- !u!114 &238526927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 238526922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 690618479
+      Data2: 1190810886
+      Data3: -851561025
+      Data4: 805751811
+    Path: event:/Van Gogh/Birdsong 2
+  minimumDelay: 2
+  maximumDelay: 3
+  overrideAttenuation: 0
+  overrideMinDistance: 1
+  overrideMaxDistance: 100
 --- !u!1001 &243075486
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3950,6 +3974,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
       insertIndex: -1
       addedObject: {fileID: 238526926}
+    - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 238526927}
   m_SourcePrefab: {fileID: 100100000, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
 --- !u!1001 &420728529
 PrefabInstance:
