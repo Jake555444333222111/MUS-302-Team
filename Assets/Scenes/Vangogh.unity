@@ -451,6 +451,30 @@ MonoBehaviour:
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 100
+--- !u!114 &14854453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14854448}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 1149541697
+      Data2: 1241380961
+      Data3: 1755440805
+      Data4: 63903053
+    Path: event:/Van Gogh/Hoopoe
+  minimumDelay: 15
+  maximumDelay: 40
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 100
 --- !u!1 &26983000
 GameObject:
   m_ObjectHideFlags: 0
@@ -1363,7 +1387,7 @@ MonoBehaviour:
       Data4: -1017411116
     Path: event:/Van Gogh/Rats
   minimumDelay: 0.1
-  maximumDelay: 0.5
+  maximumDelay: 1
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 30
@@ -1927,7 +1951,7 @@ MonoBehaviour:
   maximumDelay: 10
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 200
+  overrideMaxDistance: 150.1
 --- !u!1001 &243075486
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2166,6 +2190,7 @@ GameObject:
   - component: {fileID: 320488984}
   - component: {fileID: 320488983}
   - component: {fileID: 320488982}
+  - component: {fileID: 320488986}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -2266,6 +2291,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -34.315, z: 0}
+--- !u!114 &320488986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320488981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1 &323040138
 GameObject:
   m_ObjectHideFlags: 0
@@ -2889,6 +2945,7 @@ GameObject:
   - component: {fileID: 361642144}
   - component: {fileID: 361642143}
   - component: {fileID: 361642142}
+  - component: {fileID: 361642146}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -2989,6 +3046,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90.366, z: 0}
+--- !u!114 &361642146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 361642141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 0.1
+  maximumDelay: 0.5
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 400
 --- !u!1001 &394779645
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3275,6 +3356,7 @@ GameObject:
   - component: {fileID: 402239775}
   - component: {fileID: 402239774}
   - component: {fileID: 402239773}
+  - component: {fileID: 402239777}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -3375,6 +3457,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -36.952, z: 0}
+--- !u!114 &402239777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 402239772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1001 &406256350
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4331,7 +4444,7 @@ MonoBehaviour:
       Data4: -1557470634
     Path: event:/Van Gogh/Bird Song
   minimumDelay: 0.1
-  maximumDelay: 0.75
+  maximumDelay: 1
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 170
@@ -4603,6 +4716,7 @@ GameObject:
   - component: {fileID: 511912909}
   - component: {fileID: 511912908}
   - component: {fileID: 511912907}
+  - component: {fileID: 511912911}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -4703,6 +4817,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -2.238, z: 0}
+--- !u!114 &511912911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 511912906}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1001 &514543413
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6675,8 +6820,8 @@ MonoBehaviour:
       Data3: 1188859567
       Data4: -1557470634
     Path: event:/Van Gogh/Bird Song
-  minimumDelay: 0.1
-  maximumDelay: 2
+  minimumDelay: 2
+  maximumDelay: 5
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 50
@@ -6904,7 +7049,7 @@ MonoBehaviour:
       Data4: -1017411116
     Path: event:/Van Gogh/Rats
   minimumDelay: 0.1
-  maximumDelay: 0.5
+  maximumDelay: 1
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 30
@@ -7854,6 +7999,7 @@ GameObject:
   - component: {fileID: 1124830047}
   - component: {fileID: 1124830046}
   - component: {fileID: 1124830045}
+  - component: {fileID: 1124830049}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -7954,6 +8100,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 55.388, z: 0}
+--- !u!114 &1124830049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1124830044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 1
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &1139478655 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5988699850393837013, guid: c21c685f4066f604fa91adf87a0c0fce, type: 3}
@@ -9437,6 +9614,7 @@ GameObject:
   - component: {fileID: 1452435227}
   - component: {fileID: 1452435226}
   - component: {fileID: 1452435225}
+  - component: {fileID: 1452435229}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -9537,6 +9715,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 384.397, z: 0}
+--- !u!114 &1452435229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1452435224}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1 &1455261965
 GameObject:
   m_ObjectHideFlags: 0
@@ -9910,6 +10119,7 @@ GameObject:
   - component: {fileID: 1568261113}
   - component: {fileID: 1568261112}
   - component: {fileID: 1568261111}
+  - component: {fileID: 1568261115}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -10010,6 +10220,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 55.388, z: 0}
+--- !u!114 &1568261115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1568261110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1001 &1568787898
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11450,7 +11691,7 @@ MonoBehaviour:
       Data4: -1017411116
     Path: event:/Van Gogh/Rats
   minimumDelay: 0.1
-  maximumDelay: 0.5
+  maximumDelay: 1
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 30
@@ -12165,6 +12406,7 @@ GameObject:
   - component: {fileID: 1900903859}
   - component: {fileID: 1900903858}
   - component: {fileID: 1900903857}
+  - component: {fileID: 1900903861}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -12265,6 +12507,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90.366, z: 0}
+--- !u!114 &1900903861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900903856}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1 &1902895518
 GameObject:
   m_ObjectHideFlags: 0
@@ -12687,6 +12960,7 @@ GameObject:
   - component: {fileID: 1999949374}
   - component: {fileID: 1999949373}
   - component: {fileID: 1999949372}
+  - component: {fileID: 1999949376}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -12787,6 +13061,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -36.952, z: 0}
+--- !u!114 &1999949376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1999949371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1001 &2066585801
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12868,6 +13173,7 @@ GameObject:
   - component: {fileID: 2075149150}
   - component: {fileID: 2075149149}
   - component: {fileID: 2075149148}
+  - component: {fileID: 2075149152}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Pathway Param
@@ -12968,6 +13274,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90.366, z: 0}
+--- !u!114 &2075149152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075149147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 0.1
+  maximumDelay: 0.5
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 500
 --- !u!1001 &2086459025
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13103,6 +13433,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
       insertIndex: -1
       addedObject: {fileID: 14854452}
+    - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 14854453}
   m_SourcePrefab: {fileID: 100100000, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
 --- !u!1 &2106383926
 GameObject:
