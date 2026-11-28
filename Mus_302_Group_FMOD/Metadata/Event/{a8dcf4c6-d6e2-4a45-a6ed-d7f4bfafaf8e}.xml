@@ -143,6 +143,7 @@
 			<destination>{c11f020c-b161-4fd0-8bdb-fb41a0f09822}</destination>
 			<destination>{0f52f246-de7a-4b04-8f6e-c98ee68dafca}</destination>
 			<destination>{68b017cf-da37-4ead-b8c3-c312eb58fc43}</destination>
+			<destination>{e16f3fea-4473-4042-9451-fb4178eecb8b}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{8d3b38a7-2f16-4394-ba73-dcd7430d3f9c}" />
@@ -207,6 +208,11 @@
 		<relationship name="automators">
 			<destination>{22a39f8d-ae3a-4954-b9f1-82f02501fdd5}</destination>
 		</relationship>
+	</object>
+	<object class="GainEffect" id="{e16f3fea-4473-4042-9451-fb4178eecb8b}">
+		<property name="gain">
+			<value>-6</value>
+		</property>
 	</object>
 	<object class="MixerBusFader" id="{7aefd4e9-252e-4b34-911a-1f134134c221}" />
 	<object class="Automator" id="{22a39f8d-ae3a-4954-b9f1-82f02501fdd5}">
