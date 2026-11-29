@@ -1428,7 +1428,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 170128676}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
   m_Name: 
@@ -1878,7 +1878,7 @@ MonoBehaviour:
   maximumDelay: 20
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 300
+  overrideMaxDistance: 180
 --- !u!1 &210410580
 GameObject:
   m_ObjectHideFlags: 0
@@ -3028,7 +3028,7 @@ MonoBehaviour:
   maximumDelay: 4
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 10
+  overrideMaxDistance: 7
 --- !u!1001 &355578455
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3265,7 +3265,7 @@ MonoBehaviour:
   maximumDelay: 0.5
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 400
+  overrideMaxDistance: 500
 --- !u!1001 &394779645
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6557,7 +6557,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e8654be1893fa4a43a1d87d3d804518a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1319215739}
   m_SourcePrefab: {fileID: 100100000, guid: e8654be1893fa4a43a1d87d3d804518a, type: 3}
 --- !u!1 &755102877
 GameObject:
@@ -7541,10 +7544,197 @@ MonoBehaviour:
       Data4: -1859976778
     Path: event:/Van Gogh/Squirrel
   minimumDelay: 2
-  maximumDelay: 10
+  maximumDelay: 4
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 10
+  overrideMaxDistance: 7
+--- !u!1 &941785145
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 941785150}
+  - component: {fileID: 941785149}
+  - component: {fileID: 941785148}
+  - component: {fileID: 941785147}
+  - component: {fileID: 941785146}
+  - component: {fileID: 941785151}
+  - component: {fileID: 941785152}
+  m_Layer: 0
+  m_Name: Wine
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &941785146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941785145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: -120324296
+      Data2: 1223171880
+      Data3: -230876780
+      Data4: 1870562506
+    Path: event:/Van Gogh/Wine
+  minimumDelay: 45
+  maximumDelay: 47
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 20
+--- !u!65 &941785147
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941785145}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &941785148
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941785145}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &941785149
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941785145}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &941785150
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941785145}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -91.6, y: 1.88, z: 83.63}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &941785151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941785145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: -1744216123
+      Data2: 1166640260
+      Data3: -588084063
+      Data4: 388719907
+    Path: event:/Van Gogh/Bottle Slide
+  minimumDelay: 42
+  maximumDelay: 44
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 20
+--- !u!114 &941785152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941785145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: -1857520438
+      Data2: 1079809252
+      Data3: 654825099
+      Data4: -1529935133
+    Path: event:/Van Gogh/Chair Slide
+  minimumDelay: 30
+  maximumDelay: 39
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 100
 --- !u!1 &944024276
 GameObject:
   m_ObjectHideFlags: 0
@@ -8208,16 +8398,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
   soundEvent:
     Guid:
-      Data1: 784566227
-      Data2: 1275061955
-      Data3: 2063949221
-      Data4: -878691021
-    Path: event:/Wind Trees
-  minimumDelay: 10
-  maximumDelay: 20
+      Data1: 1302760767
+      Data2: 1329526995
+      Data3: 82162060
+      Data4: 1482445841
+    Path: event:/Van Gogh/Wood Pig 2
+  minimumDelay: 3
+  maximumDelay: 7
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 100
+  overrideMaxDistance: 70
 --- !u!1 &1103905338
 GameObject:
   m_ObjectHideFlags: 0
@@ -9233,11 +9423,11 @@ MonoBehaviour:
       Data3: -1863548495
       Data4: -1859976778
     Path: event:/Van Gogh/Squirrel
-  minimumDelay: 15
-  maximumDelay: 15
+  minimumDelay: 2
+  maximumDelay: 7
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 20
+  overrideMaxDistance: 3
 --- !u!1 &1267660066
 GameObject:
   m_ObjectHideFlags: 0
@@ -9365,6 +9555,35 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1267660066}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1319215735 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e8654be1893fa4a43a1d87d3d804518a, type: 3}
+  m_PrefabInstance: {fileID: 751685186}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1319215739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1319215735}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 2135240407
+      Data2: 1297930933
+      Data3: -1863548495
+      Data4: -1859976778
+    Path: event:/Van Gogh/Squirrel
+  minimumDelay: 2
+  maximumDelay: 3
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 3
 --- !u!1 &1330909888
 GameObject:
   m_ObjectHideFlags: 0
@@ -10054,7 +10273,6 @@ GameObject:
   - component: {fileID: 1452435227}
   - component: {fileID: 1452435226}
   - component: {fileID: 1452435225}
-  - component: {fileID: 1452435229}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Field Param
@@ -10155,37 +10373,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 384.397, z: 0}
---- !u!114 &1452435229
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1452435224}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
-    Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: -1
-  OverrideMaxDistance: -1
 --- !u!1 &1455261965
 GameObject:
   m_ObjectHideFlags: 0
@@ -11843,7 +12030,7 @@ MonoBehaviour:
   Params: []
   OverrideAttenuation: 1
   OverrideMinDistance: 1
-  OverrideMaxDistance: 10
+  OverrideMaxDistance: 7
 --- !u!1 &1767146409
 GameObject:
   m_ObjectHideFlags: 0
@@ -13038,28 +13225,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 1900903856}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
-  CollisionTag: 
-  EventReference:
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  Event: 
-  EventPlayTrigger: 0
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: -1
-  OverrideMaxDistance: -1
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 1
+  maximumDelay: 2
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 300
 --- !u!1 &1902895518
 GameObject:
   m_ObjectHideFlags: 0
@@ -14155,7 +14335,7 @@ MonoBehaviour:
   maximumDelay: 60
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 150
+  overrideMaxDistance: 75
 --- !u!1001 &2122270770
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14461,3 +14641,4 @@ SceneRoots:
   - {fileID: 361642145}
   - {fileID: 1900903860}
   - {fileID: 2075149151}
+  - {fileID: 941785150}

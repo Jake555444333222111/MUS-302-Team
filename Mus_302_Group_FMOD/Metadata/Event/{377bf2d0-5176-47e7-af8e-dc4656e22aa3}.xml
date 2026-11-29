@@ -102,6 +102,7 @@
 		<relationship name="effects">
 			<destination>{b97410be-68d8-4790-9ae4-b498f6aa8c1e}</destination>
 			<destination>{533625cf-9b3d-4bf0-94df-8eac3875541f}</destination>
+			<destination>{fd2532a1-dfb7-42b3-85f1-4f2d8f1fb09d}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{331c3205-48bf-4057-aedf-91d0cd9d0f3b}" />
@@ -119,15 +120,12 @@
 			<destination>{494db63e-7248-4f7c-9dc5-cf045d2f385f}</destination>
 			<destination>{cfd40ab6-edf8-4ea8-b97d-e94cb23f78c0}</destination>
 			<destination>{0fec4966-0a74-4b6e-89a3-94e8b576db42}</destination>
-			<destination>{dcdf6c80-9af2-45e4-9a35-d17c2f1676e9}</destination>
 			<destination>{1e769f19-9b8e-46cd-81aa-f246bbf0b6cd}</destination>
 			<destination>{a30b98a4-5b60-41f3-9374-6136ed9161fa}</destination>
 			<destination>{b1970ab3-ff62-42b6-afdf-18ad0a94d28f}</destination>
 			<destination>{faedb4a7-0839-4de8-83c3-4cfe30dda92f}</destination>
 			<destination>{4338a29e-ee78-4d17-9493-2a843877b3a6}</destination>
-			<destination>{34866226-79fa-43a9-b652-05c07ba296be}</destination>
 			<destination>{06a3e60f-40ba-417a-82c6-8db80e65d0b5}</destination>
-			<destination>{e8249c20-cebc-4a74-986e-be1a9748c3a8}</destination>
 			<destination>{9b9e5b19-f261-47e6-b790-4531e55e1ae7}</destination>
 			<destination>{ec3b90e6-2a91-45d9-8b3d-12338f504065}</destination>
 			<destination>{49b70cde-a5e8-4127-ac89-dcca2e997afd}</destination>
@@ -169,15 +167,12 @@
 			<destination>{40d12883-2a48-40b7-85d4-4a4cb3d4902e}</destination>
 			<destination>{6992e9c8-a8d0-4135-a6ba-1336968e513c}</destination>
 			<destination>{0647e2cf-1f3d-4f1b-a7e0-18fc2c249d51}</destination>
-			<destination>{6d609f0f-efc6-4659-a4c9-d46ca4ff1b63}</destination>
 			<destination>{da2f4aa5-8472-4661-9f0d-4260c41b1063}</destination>
 			<destination>{0fefff9f-9ac7-4041-8d04-b788735a1d95}</destination>
 			<destination>{2f97eb9a-27a5-4a43-a407-73a8d3632c5e}</destination>
 			<destination>{8832fe65-c136-435f-be3a-32e0cead3b14}</destination>
 			<destination>{d5ad1304-c1a9-492d-ae02-aaa856de68a3}</destination>
-			<destination>{69c77a40-bd02-4a3f-9993-f1a0ff0dd177}</destination>
 			<destination>{1fa39de5-a805-4052-b476-2e468404c19a}</destination>
-			<destination>{61ef94f0-5e16-473d-8a86-0284b7aa00a2}</destination>
 			<destination>{efbb21f9-ca48-4f35-9334-68197ccfe60d}</destination>
 			<destination>{e27f272e-597b-4b5b-9e89-2f5fbb2e06f9}</destination>
 			<destination>{488cffb5-33d7-4665-8780-81109e9a98d0}</destination>
@@ -219,15 +214,12 @@
 			<destination>{8524f54e-775e-4af7-aa52-3ba1e3895ef0}</destination>
 			<destination>{bcb27d59-b8c7-4f30-a77f-504f52c645a6}</destination>
 			<destination>{2b97e3ad-e46c-44e2-a1db-3790da916c91}</destination>
-			<destination>{527d16ec-8e4b-4e2c-9598-ccc1da42df11}</destination>
 			<destination>{87697879-a607-419a-80c1-fc9586efd207}</destination>
 			<destination>{57978b03-e15f-49de-8be1-c69f511059a7}</destination>
 			<destination>{4375306b-b16b-4a66-90af-f7323979302c}</destination>
 			<destination>{47bad4bf-0a1b-42f1-afdb-95c9b3ef3cdb}</destination>
 			<destination>{86499ba7-6262-4cf1-9fa5-81f305775007}</destination>
-			<destination>{0c38f960-9eb8-414f-8ab2-aa3728eeb969}</destination>
 			<destination>{8857ec5b-6491-4b2e-9c54-40f3c9a95c41}</destination>
-			<destination>{e7517292-5c65-40dd-bece-ab49c8462efa}</destination>
 			<destination>{b2b169a9-2fc3-4793-bf05-756ad056cdae}</destination>
 			<destination>{1e465626-3f84-4052-93f2-8092a7f09f9c}</destination>
 			<destination>{94cb3b7e-fd33-432b-bc48-5ad0b5960adf}</destination>
@@ -258,6 +250,11 @@
 	<object class="MixerBusFader" id="{103c6a6e-858e-44e0-9f12-e308b2d60233}" />
 	<object class="MixerBusFader" id="{b97410be-68d8-4790-9ae4-b498f6aa8c1e}" />
 	<object class="SpatialiserEffect" id="{533625cf-9b3d-4bf0-94df-8eac3875541f}" />
+	<object class="GainEffect" id="{fd2532a1-dfb7-42b3-85f1-4f2d8f1fb09d}">
+		<property name="gain">
+			<value>-6.5</value>
+		</property>
+	</object>
 	<object class="SingleSound" id="{897e1ea3-cefc-45ab-a207-e243b35d66fc}">
 		<relationship name="audioFile">
 			<destination>{1bd06e59-010e-446a-9ea4-f2ce37a2fc52}</destination>
@@ -288,11 +285,6 @@
 			<destination>{1811997b-fbbe-42c7-bcf1-ae2ffcba2119}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{dcdf6c80-9af2-45e4-9a35-d17c2f1676e9}">
-		<relationship name="audioFile">
-			<destination>{33eac894-031e-458d-a1fc-73fc08f0cfe6}</destination>
-		</relationship>
-	</object>
 	<object class="SingleSound" id="{1e769f19-9b8e-46cd-81aa-f246bbf0b6cd}">
 		<relationship name="audioFile">
 			<destination>{47951570-537a-4647-9a46-1b7c8611af21}</destination>
@@ -318,19 +310,9 @@
 			<destination>{9346f3be-9469-4fab-8307-d6e81d50959f}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{34866226-79fa-43a9-b652-05c07ba296be}">
-		<relationship name="audioFile">
-			<destination>{9dc8bb0b-9615-4dcd-93af-04e049242637}</destination>
-		</relationship>
-	</object>
 	<object class="SingleSound" id="{06a3e60f-40ba-417a-82c6-8db80e65d0b5}">
 		<relationship name="audioFile">
 			<destination>{a8298c64-f7fc-48c3-8449-c3ac7a7eca68}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{e8249c20-cebc-4a74-986e-be1a9748c3a8}">
-		<relationship name="audioFile">
-			<destination>{2c8833ba-a9ae-4bce-b4d3-58b95384dc57}</destination>
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{9b9e5b19-f261-47e6-b790-4531e55e1ae7}">
@@ -488,11 +470,6 @@
 			<destination>{1811997b-fbbe-42c7-bcf1-ae2ffcba2119}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{6d609f0f-efc6-4659-a4c9-d46ca4ff1b63}">
-		<relationship name="audioFile">
-			<destination>{33eac894-031e-458d-a1fc-73fc08f0cfe6}</destination>
-		</relationship>
-	</object>
 	<object class="SingleSound" id="{da2f4aa5-8472-4661-9f0d-4260c41b1063}">
 		<relationship name="audioFile">
 			<destination>{47951570-537a-4647-9a46-1b7c8611af21}</destination>
@@ -518,19 +495,9 @@
 			<destination>{9346f3be-9469-4fab-8307-d6e81d50959f}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{69c77a40-bd02-4a3f-9993-f1a0ff0dd177}">
-		<relationship name="audioFile">
-			<destination>{9dc8bb0b-9615-4dcd-93af-04e049242637}</destination>
-		</relationship>
-	</object>
 	<object class="SingleSound" id="{1fa39de5-a805-4052-b476-2e468404c19a}">
 		<relationship name="audioFile">
 			<destination>{a8298c64-f7fc-48c3-8449-c3ac7a7eca68}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{61ef94f0-5e16-473d-8a86-0284b7aa00a2}">
-		<relationship name="audioFile">
-			<destination>{2c8833ba-a9ae-4bce-b4d3-58b95384dc57}</destination>
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{efbb21f9-ca48-4f35-9334-68197ccfe60d}">
@@ -688,11 +655,6 @@
 			<destination>{1811997b-fbbe-42c7-bcf1-ae2ffcba2119}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{527d16ec-8e4b-4e2c-9598-ccc1da42df11}">
-		<relationship name="audioFile">
-			<destination>{33eac894-031e-458d-a1fc-73fc08f0cfe6}</destination>
-		</relationship>
-	</object>
 	<object class="SingleSound" id="{87697879-a607-419a-80c1-fc9586efd207}">
 		<relationship name="audioFile">
 			<destination>{47951570-537a-4647-9a46-1b7c8611af21}</destination>
@@ -718,19 +680,9 @@
 			<destination>{9346f3be-9469-4fab-8307-d6e81d50959f}</destination>
 		</relationship>
 	</object>
-	<object class="SingleSound" id="{0c38f960-9eb8-414f-8ab2-aa3728eeb969}">
-		<relationship name="audioFile">
-			<destination>{9dc8bb0b-9615-4dcd-93af-04e049242637}</destination>
-		</relationship>
-	</object>
 	<object class="SingleSound" id="{8857ec5b-6491-4b2e-9c54-40f3c9a95c41}">
 		<relationship name="audioFile">
 			<destination>{a8298c64-f7fc-48c3-8449-c3ac7a7eca68}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{e7517292-5c65-40dd-bece-ab49c8462efa}">
-		<relationship name="audioFile">
-			<destination>{2c8833ba-a9ae-4bce-b4d3-58b95384dc57}</destination>
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{b2b169a9-2fc3-4793-bf05-756ad056cdae}">
