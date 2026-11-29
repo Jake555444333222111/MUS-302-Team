@@ -206,7 +206,7 @@
 	<object class="SpatialiserEffect" id="{5ea5e5cc-447a-4c67-ac3c-35157abee5c6}" />
 	<object class="GainEffect" id="{617308bb-808c-4542-8b8b-c3d6866f414b}">
 		<property name="gain">
-			<value>-6</value>
+			<value>-12</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{093cd557-2be3-45be-9cc7-cb1206015e4d}" />

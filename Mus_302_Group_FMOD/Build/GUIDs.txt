@@ -1,0 +1,113 @@
+{6e9565ab-aad7-41e4-90c6-d06c84ecca5e} bank:/Beksinski
+{7a179d45-afc0-4f4b-b169-ae15b7eec22d} bank:/Kandinsky Objects
+{1ff1b3a7-81ea-449d-9844-c2c28217dcba} bank:/Master
+{87ec9373-f091-08df-1e0d-483c73e4da22} bank:/Master.strings
+{b5810940-3505-4e71-b12c-5c4d1f18082b} bank:/Van Gogh
+{a017a861-d9dc-4efd-a115-2069bea1b3f0} bank:/test
+{73918eca-a590-42ad-b09f-25abd11b368e} bus:/
+{e68566a7-fa9b-4fbd-8567-da28b1cfcdb2} bus:/Beksinski(SFX)
+{eccbb854-ff07-4001-bb56-09e5b8b49cd2} bus:/Kandinsky(Reverb)
+{cae2b6ce-9c5b-401f-a91e-2c6eea954998} bus:/Kandinsky(SFX)
+{4759773d-aee9-4aa9-8d8f-f0fef693e1d7} event:/Art Gallery/Composition 8 - Kadinsky 1
+{16012614-f54c-4309-bd98-13d4e00e20e9} event:/Beksinski/Dark Ambience
+{5f703c27-a131-4e0f-bfa6-f4487d8ecff7} event:/Beksinski/fireplace
+{c6856f19-7874-4d76-8967-8bf1c3621cdb} event:/Beksinski/screams
+{4a086a2d-a73f-4e87-9067-fa1d47838e7c} event:/Footsteps/Footsteps
+{bdf32340-6895-46d5-999c-1f2b7567219e} event:/Kandinski/s1/S1_01-4
+{da5b4c5d-95a6-4616-a4d3-82699db803e5} event:/Kandinski/s1/S1_O11
+{33e633f5-03e4-4335-bc47-fd01a723e114} event:/Kandinski/s1/S1_O12
+{d3dfcf28-c44a-470a-b270-599591fb348e} event:/Kandinski/s1/S1_O14
+{fe5d95a7-8217-4c95-afa7-cc9954fb490e} event:/Kandinski/s1/S1_O15_1
+{69d1ef58-189e-46f6-887d-0f0072d0099e} event:/Kandinski/s1/S1_O15_2
+{d9be5b8b-2a56-430e-97cb-730cd830501d} event:/Kandinski/s1/S1_O16
+{924d5015-b210-4046-ae62-d19555396e83} event:/Kandinski/s1/S1_O17
+{8ccb60b3-3aa5-492e-9cb4-cf8fce2230f0} event:/Kandinski/s1/S1_O20
+{597f6e3d-67d7-43aa-953d-1ea03581f0de} event:/Kandinski/s1/S1_O4
+{7f2f34eb-fbdd-405d-8768-74a748ac29da} event:/Kandinski/s1/S1_O5
+{599e1cff-09c9-47de-991d-927598c34761} event:/Kandinski/s1/S1_O6
+{12c7e589-a1d1-4e16-9165-3b5e6e3d4c0c} event:/Kandinski/s1/S1_O7
+{03b9b87c-8d62-4f6c-9701-a90e5c161760} event:/Kandinski/s2/S2_O1
+{a5599b1e-8b10-4d71-acc1-442684991867} event:/Kandinski/s2/S2_O10
+{4d931a55-c265-4818-b719-596061bac34a} event:/Kandinski/s2/S2_O11
+{4b4b1399-18d7-4ea5-94a5-826476483ebd} event:/Kandinski/s2/S2_O12
+{7617a632-d84e-48c2-a3d9-f76b8ce6fcfa} event:/Kandinski/s2/S2_O14
+{60121d5d-b0ad-4c30-a7e4-6dfdb7aa9600} event:/Kandinski/s2/S2_O15-O17
+{ac96f9c1-0dde-4320-963d-eff93c20e10a} event:/Kandinski/s2/S2_O2
+{5f3e44ad-beef-4a7a-85df-c4ee86c11f1f} event:/Kandinski/s2/S2_O3
+{057b008d-ca19-4fdb-a5e8-9d20b1c86b8d} event:/Kandinski/s2/S2_O4
+{c943f56b-9941-4859-bf4b-fc66283558de} event:/Kandinski/s2/S2_O5
+{8be053b6-5a27-449b-af35-068757649677} event:/Kandinski/s2/S2_O6
+{cd82ed92-3eff-4452-98e8-b56a65d39397} event:/Kandinski/s2/S2_O7
+{913f8bb9-ea04-4559-83ef-f2473cf9e810} event:/Kandinski/s2/S2_O8
+{263e2f81-8e45-4ada-8c60-6fbbacf264b6} event:/Kandinski/s2/S2_O9
+{df588dd2-b209-451e-aee5-492b5521105c} event:/Kandinski/s3/S3_O1
+{5036e0a3-b692-40e5-a3a9-323fa619f67a} event:/Kandinski/s3/S3_O10
+{6783cdf8-9e83-4af4-b81f-c3afdae1b64e} event:/Kandinski/s3/S3_O11
+{dd18bbdc-792c-4c13-b5c9-a01cbc1aef24} event:/Kandinski/s3/S3_O12_RandomCont
+{675f7ba8-aff0-4f6b-82ed-403a307865db} event:/Kandinski/s3/S3_O13
+{cd6bb356-869f-44e4-9f24-d2c618e6c6da} event:/Kandinski/s3/S3_O14
+{7db198dc-5ce4-4f2b-9a04-a7390b56ebaa} event:/Kandinski/s3/S3_O18
+{ef925ebf-2efd-4001-9889-03c9a38bacb5} event:/Kandinski/s3/S3_O2
+{f7646032-67fc-4e77-a479-f95aa154533e} event:/Kandinski/s3/S3_O3
+{86b6fe12-a906-4f47-8155-8804aa98445a} event:/Kandinski/s3/S3_O5
+{5a4d48d1-7e1e-4413-b44a-9fd46b43a8ba} event:/Kandinski/s3/S3_O6
+{612f2801-8ac0-4fa9-a34d-0c2daab02d5a} event:/Kandinski/s3/S3_O7&8
+{fa5b2913-6ca0-4eea-8aca-7f824427202e} event:/Kandinski/s3/S3_O9
+{169e35ed-14a5-4cc9-81ad-6e6718cce5be} event:/Kandinski/s3/ramdom containr 1
+{be084208-f1b6-43e6-8512-5e75433d7d4f} event:/Kandinski/s3/ramdom containr 2
+{2048343a-5b3a-4c37-a425-0a9a42439ec6} event:/Kandinski/s4/S4_30
+{b9fdf429-fbcf-4196-b15e-ac55e2ff3e6a} event:/Kandinski/s4/S4_31
+{1e7b893e-b7cd-4b08-8330-4572a4e91ccd} event:/Kandinski/s4/S4_34
+{72e7c913-1c93-4442-8723-d9297c33d065} event:/Kandinski/s4/S4_36
+{7c30ca67-d52f-4c74-83e4-f8a0b6201137} event:/Kandinski/s4/S4_37
+{ebaebd57-bdcd-4210-bb42-35b257b8171d} event:/Kandinski/s4/S4_O10
+{2d8adbe3-78b3-4d02-b6c5-c92695bdb8dd} event:/Kandinski/s4/S4_O11
+{80c43701-2fac-4a2b-b2c2-a085093f201a} event:/Kandinski/s4/S4_O12
+{187e4030-cf79-470e-9a78-1a5eef6952fb} event:/Kandinski/s4/S4_O13
+{415a6171-3833-4f99-a40d-7afb8104ccce} event:/Kandinski/s4/S4_O14
+{f9199a02-ba23-4da5-9fd1-3ca607c2c71d} event:/Kandinski/s4/S4_O15
+{e5165604-804f-42e1-a52d-59ffb0a655c7} event:/Kandinski/s4/S4_O16
+{5f15087c-cba4-4685-95be-776b7b75d281} event:/Kandinski/s4/S4_O17
+{fb8009ae-69b4-42e8-8485-6579f0586413} event:/Kandinski/s4/S4_O18
+{46010176-1fcc-430e-8bbc-3604e72e6765} event:/Kandinski/s4/S4_O2
+{505a3c74-5e7b-4b2f-8950-d4e8761c4cc9} event:/Kandinski/s4/S4_O20
+{6dd06c4a-ea6c-4ab0-93c2-1e27a5c17d1c} event:/Kandinski/s4/S4_O21
+{69fcb68a-5bb9-4708-ada1-aade604d3bbd} event:/Kandinski/s4/S4_O22
+{dd1d8450-448d-4cad-8b45-979bde753673} event:/Kandinski/s4/S4_O23
+{5f96d512-26ce-4a43-bc8e-57c5dd94036c} event:/Kandinski/s4/S4_O24
+{a6842612-cfef-4ce6-8ad6-53d42c701e4f} event:/Kandinski/s4/S4_O24(grid)
+{7b65944f-9ee2-4906-b219-61898b343ea8} event:/Kandinski/s4/S4_O25
+{5f05baca-48b9-4ae3-af56-6730dc4ea5bd} event:/Kandinski/s4/S4_O26
+{ef4d579b-6af0-416e-9d22-a1b18cb425de} event:/Kandinski/s4/S4_O27
+{fc4e3f26-a224-4339-b296-5a6587de7323} event:/Kandinski/s4/S4_O28_BW
+{68771388-138f-4efa-932a-8fa3c9bcc812} event:/Kandinski/s4/S4_O28_R
+{22e13e74-bef3-4e84-97ed-589002fba2cf} event:/Kandinski/s4/S4_O28_Y
+{b0b7e43d-a4d3-4bdc-a762-a288fa42e583} event:/Kandinski/s4/S4_O32
+{d996240c-64d9-4a87-a487-a9db4a4bfe78} event:/Kandinski/s4/S4_O33
+{5ba8c18e-70f0-48d6-a156-5fc60a9121bf} event:/Kandinski/s4/S4_O38
+{f04c0dba-7cef-4090-94a9-047bacd66af9} event:/Kandinski/s4/S4_O5
+{d25d3514-5c87-482d-91c5-4d579c04ec81} event:/Kandinski/s4/S4_O6(hum)
+{a09366aa-13ce-4abb-854a-96d52c954591} event:/Kandinski/s4/S4_O6(thump)
+{b0076d34-a56c-4c5a-b3f1-998fbdab748d} event:/Kandinski/s4/S4_O7
+{ddf06652-0f48-41e0-9aa6-cf041153a8e5} event:/Kandinski/s4/S4_O7 (high)
+{8d5a9c58-eb86-4a9f-9477-e626e2caacdc} event:/Kandinski/s4/S4_O8
+{373ed03d-c930-40c0-a238-a44543005f4d} event:/Kandinski/s4/S4_O9
+{f8915570-0230-4280-91da-9ce425953b1e} event:/Kandinski/s4/ramdom containr 3
+{1b522491-0759-4866-83ec-21dfeb3b4c7d} event:/Kandinski/s4/ramdom containr 4
+{377bf2d0-5176-47e7-af8e-dc4656e22aa3} event:/Van Gogh/Bird Song
+{292a006f-5506-46fa-bf35-3ecd03cc0630} event:/Van Gogh/Birdsong 2
+{98095fc5-8484-4589-a18c-f2dc23652b17} event:/Van Gogh/Bottle Slide
+{ec3af7de-a7e6-4602-8e05-a118e0958da2} event:/Van Gogh/Crickets
+{194703d1-48b6-430a-913a-e565a7c8482f} event:/Van Gogh/Cuckoo
+{39da8770-29fb-410c-a0f2-b2426545b998} event:/Van Gogh/Hay Rats
+{44849d41-f861-49fd-a5e6-a1684d15cf03} event:/Van Gogh/Hoopoe
+{0eeb0932-1c0d-4be9-8e76-0f2dd4895bc3} event:/Van Gogh/Rats
+{7f452ed7-dab5-4d5c-b181-ec90b6012391} event:/Van Gogh/Squirrel
+{afd0c7cc-adf8-4224-8877-caadfa1e7e9e} event:/Van Gogh/Whitling
+{a8dcf4c6-d6e2-4a45-a6ed-d7f4bfafaf8e} event:/Van Gogh/Wind
+{f8d3ff38-1f28-48e8-9419-3df2ca847e6f} event:/Van Gogh/Wine
+{e5a5c4d1-4c3c-4aa7-8b9f-3e099dc307fe} event:/Van Gogh/Wood Pig
+{4da68d3f-f8d3-4f3e-8cb1-e50411545c58} event:/Van Gogh/Wood Pig 2
+{c44390c8-3bef-4102-bade-cbe4edaaed8e} event:/Van Gogh/test
+{2ec387d3-e6c3-4bff-a55d-057b333da0cb} event:/Wind Trees
+{cbba7594-f39a-47fd-9447-832039e1072e} parameter:/Groyund Types
