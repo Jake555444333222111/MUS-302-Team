@@ -375,6 +375,9 @@
 		<property name="name">
 			<value>Gravel</value>
 		</property>
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<property name="playlistMode">
 			<value>1</value>
 		</property>
@@ -410,6 +413,9 @@
 		<property name="name">
 			<value>Shrubbery</value>
 		</property>
+		<property name="volume">
+			<value>-14</value>
+		</property>
 		<property name="playlistMode">
 			<value>1</value>
 		</property>
@@ -442,6 +448,9 @@
 	<object class="MultiSound" id="{7ef0b9b1-942f-4e92-bd92-0064f85e44cb}">
 		<property name="name">
 			<value>Grass</value>
+		</property>
+		<property name="volume">
+			<value>-18</value>
 		</property>
 		<property name="playlistMode">
 			<value>1</value>
