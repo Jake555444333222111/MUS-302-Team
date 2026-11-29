@@ -376,7 +376,7 @@
 			<value>Gravel</value>
 		</property>
 		<property name="volume">
-			<value>-10</value>
+			<value>-36</value>
 		</property>
 		<property name="playlistMode">
 			<value>1</value>
@@ -414,7 +414,7 @@
 			<value>Shrubbery</value>
 		</property>
 		<property name="volume">
-			<value>-14</value>
+			<value>-31</value>
 		</property>
 		<property name="playlistMode">
 			<value>1</value>
@@ -450,7 +450,7 @@
 			<value>Grass</value>
 		</property>
 		<property name="volume">
-			<value>-18</value>
+			<value>-37</value>
 		</property>
 		<property name="playlistMode">
 			<value>1</value>

@@ -474,7 +474,7 @@ MonoBehaviour:
   maximumDelay: 40
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 100
+  overrideMaxDistance: 50
 --- !u!1 &26983000
 GameObject:
   m_ObjectHideFlags: 0
@@ -1851,7 +1851,7 @@ MonoBehaviour:
       Data4: -1557470634
     Path: event:/Van Gogh/Bird Song
   minimumDelay: 0.1
-  maximumDelay: 0.75
+  maximumDelay: 3
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 200
@@ -2033,7 +2033,7 @@ MonoBehaviour:
       Data4: -1557470634
     Path: event:/Van Gogh/Bird Song
   minimumDelay: 0.1
-  maximumDelay: 0.9
+  maximumDelay: 3
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 100
@@ -2060,7 +2060,7 @@ MonoBehaviour:
   maximumDelay: 10
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 150.1
+  overrideMaxDistance: 200
 --- !u!114 &238526927
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2084,7 +2084,7 @@ MonoBehaviour:
   maximumDelay: 3
   overrideAttenuation: 0
   overrideMinDistance: 1
-  overrideMaxDistance: 100
+  overrideMaxDistance: 200
 --- !u!1001 &243075486
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8407,7 +8407,7 @@ MonoBehaviour:
   maximumDelay: 7
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 70
+  overrideMaxDistance: 75
 --- !u!1 &1103905338
 GameObject:
   m_ObjectHideFlags: 0
@@ -10530,6 +10530,7 @@ GameObject:
   - component: {fileID: 1479352837}
   - component: {fileID: 1479352836}
   - component: {fileID: 1479352835}
+  - component: {fileID: 1479352840}
   m_Layer: 0
   m_Name: Kricket 1
   m_TagString: Untagged
@@ -10661,6 +10662,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1479352840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479352834}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 1
+  maximumDelay: 2
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 600
 --- !u!1001 &1501607946
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11916,6 +11941,7 @@ GameObject:
   - component: {fileID: 1754091390}
   - component: {fileID: 1754091389}
   - component: {fileID: 1754091388}
+  - component: {fileID: 1754091393}
   m_Layer: 0
   m_Name: Kricket 1 (4)
   m_TagString: Untagged
@@ -12047,6 +12073,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1754091393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1754091387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 1
+  maximumDelay: 2
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 600
 --- !u!1001 &1760004265
 PrefabInstance:
   m_ObjectHideFlags: 0
