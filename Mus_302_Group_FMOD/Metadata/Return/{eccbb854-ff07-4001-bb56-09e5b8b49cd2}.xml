@@ -26,7 +26,7 @@
 	<object class="MixerBusPanner" id="{50fe9873-95f5-4ba9-8cd8-fdd7392edc8e}" />
 	<object class="SFXReverbEffect" id="{11157a0e-f03a-4afa-9a2c-f9db92b1e1f7}">
 		<property name="decayTime">
-			<value>3900</value>
+			<value>4100</value>
 		</property>
 		<property name="earlyDelay">
 			<value>250</value>
@@ -38,7 +38,7 @@
 			<value>-16</value>
 		</property>
 		<property name="dryLevel">
-			<value>-29.5</value>
+			<value>-49</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{2e61854a-384e-4247-a425-f604c7deabed}" />
