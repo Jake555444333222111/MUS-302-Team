@@ -211,7 +211,7 @@
 	</object>
 	<object class="GainEffect" id="{e16f3fea-4473-4042-9451-fb4178eecb8b}">
 		<property name="gain">
-			<value>-6</value>
+			<value>-24.5</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{7aefd4e9-252e-4b34-911a-1f134134c221}" />

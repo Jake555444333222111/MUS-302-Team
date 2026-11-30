@@ -422,8 +422,8 @@ MonoBehaviour:
       Data3: 1188859567
       Data4: -1557470634
     Path: event:/Van Gogh/Bird Song
-  minimumDelay: 20
-  maximumDelay: 25
+  minimumDelay: 0.1
+  maximumDelay: 5
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 50
@@ -446,8 +446,8 @@ MonoBehaviour:
       Data3: 2063949221
       Data4: -878691021
     Path: event:/Wind Trees
-  minimumDelay: 15
-  maximumDelay: 40
+  minimumDelay: 1
+  maximumDelay: 1.5
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 100
@@ -471,7 +471,7 @@ MonoBehaviour:
       Data4: 63903053
     Path: event:/Van Gogh/Hoopoe
   minimumDelay: 15
-  maximumDelay: 40
+  maximumDelay: 20
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 50
@@ -1243,6 +1243,7 @@ GameObject:
   - component: {fileID: 161483375}
   - component: {fileID: 161483374}
   - component: {fileID: 161483373}
+  - component: {fileID: 161483377}
   m_Layer: 0
   m_Name: Field Param
   m_TagString: Field Param
@@ -1343,6 +1344,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 91.116, z: 0}
+--- !u!114 &161483377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 161483372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 2
+  maximumDelay: 5
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 200
 --- !u!1001 &163297524
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1851,7 +1876,7 @@ MonoBehaviour:
       Data4: -1557470634
     Path: event:/Van Gogh/Bird Song
   minimumDelay: 0.1
-  maximumDelay: 3
+  maximumDelay: 5
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 200
@@ -1874,11 +1899,35 @@ MonoBehaviour:
       Data3: 2063949221
       Data4: -878691021
     Path: event:/Wind Trees
-  minimumDelay: 1
-  maximumDelay: 20
+  minimumDelay: 2
+  maximumDelay: 3
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 180
+--- !u!114 &208456565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208456559}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: -1821243926
+      Data2: 1103536088
+      Data3: -2015980416
+      Data4: -567052168
+    Path: event:/Van Gogh/Owl
+  minimumDelay: 4
+  maximumDelay: 15
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 230
 --- !u!1 &210410580
 GameObject:
   m_ObjectHideFlags: 0
@@ -2056,8 +2105,8 @@ MonoBehaviour:
       Data3: 2063949221
       Data4: -878691021
     Path: event:/Wind Trees
-  minimumDelay: 5
-  maximumDelay: 10
+  minimumDelay: 1
+  maximumDelay: 5
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 200
@@ -3265,7 +3314,7 @@ MonoBehaviour:
   maximumDelay: 0.5
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 500
+  overrideMaxDistance: 600
 --- !u!1001 &394779645
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8380,7 +8429,7 @@ MonoBehaviour:
       Data4: -1557470634
     Path: event:/Van Gogh/Bird Song
   minimumDelay: 0.1
-  maximumDelay: 0.2
+  maximumDelay: 5
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 40
@@ -8408,6 +8457,30 @@ MonoBehaviour:
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 75
+--- !u!114 &1094855816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1094855810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0f507f900159b149becc89931f2941b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODRandomPlayer
+  soundEvent:
+    Guid:
+      Data1: 784566227
+      Data2: 1275061955
+      Data3: 2063949221
+      Data4: -878691021
+    Path: event:/Wind Trees
+  minimumDelay: 5
+  maximumDelay: 50
+  overrideAttenuation: 1
+  overrideMinDistance: 1
+  overrideMaxDistance: 200
 --- !u!1 &1103905338
 GameObject:
   m_ObjectHideFlags: 0
@@ -10148,6 +10221,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
       insertIndex: -1
       addedObject: {fileID: 208456563}
+    - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 208456565}
   m_SourcePrefab: {fileID: 100100000, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
 --- !u!1 &1447570257
 GameObject:
@@ -11368,6 +11444,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1094855814}
+    - targetCorrespondingSourceObject: {fileID: 3351107634038123682, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1094855816}
   m_SourcePrefab: {fileID: 100100000, guid: e061c3c2929a4ff4ea6e1fcc179c3f99, type: 3}
 --- !u!1001 &1707497372
 PrefabInstance:
