@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{1854ef66-fb69-46c8-9c06-a36849946ad8}">
+		<property name="name">
+			<value>Van Gogh (SFX)</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{2a2fb1b2-e475-4de3-969e-409c77b4381b}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{6b875ed1-15a6-441b-90a8-8bf24ee8c234}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{73918eca-a590-42ad-b09f-25abd11b368e}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{2a2fb1b2-e475-4de3-969e-409c77b4381b}">
+		<relationship name="effects">
+			<destination>{40d01342-f138-44a5-9080-655dee277861}</destination>
+			<destination>{e0ee5ee0-6165-464c-89de-9f121bba1ba5}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{6b875ed1-15a6-441b-90a8-8bf24ee8c234}" />
+	<object class="MixerBusFader" id="{40d01342-f138-44a5-9080-655dee277861}" />
+	<object class="MixerSend" id="{e0ee5ee0-6165-464c-89de-9f121bba1ba5}">
+		<property name="level">
+			<value>-18</value>
+		</property>
+		<property name="inputFormat">
+			<value>2</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{f07c16da-c450-414a-a927-eadb940b0315}</destination>
+		</relationship>
+	</object>
+</objects>

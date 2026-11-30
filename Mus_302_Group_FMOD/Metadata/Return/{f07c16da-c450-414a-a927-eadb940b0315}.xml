@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerReturn" id="{f07c16da-c450-414a-a927-eadb940b0315}">
+		<property name="name">
+			<value>Van Gogh (Reverb)</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{6b7d5473-e697-4cd8-8926-718a878e8125}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{3ba73cac-1764-4b54-a7cb-a5ba1dbbb237}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{73918eca-a590-42ad-b09f-25abd11b368e}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{6b7d5473-e697-4cd8-8926-718a878e8125}">
+		<relationship name="effects">
+			<destination>{59387a24-b58e-4a6b-9572-ae9a745af808}</destination>
+			<destination>{b83c67c8-906a-4ddb-99dc-7bf4dff7dbec}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{3ba73cac-1764-4b54-a7cb-a5ba1dbbb237}" />
+	<object class="SFXReverbEffect" id="{59387a24-b58e-4a6b-9572-ae9a745af808}">
+		<property name="decayTime">
+			<value>600</value>
+		</property>
+		<property name="earlyDelay">
+			<value>8.5</value>
+		</property>
+		<property name="lateDelay">
+			<value>20.5</value>
+		</property>
+		<property name="HFDecayRatio">
+			<value>31</value>
+		</property>
+		<property name="diffusion">
+			<value>78.5</value>
+		</property>
+		<property name="density">
+			<value>43</value>
+		</property>
+		<property name="lowShelfFrequency">
+			<value>710</value>
+		</property>
+		<property name="wetLevel">
+			<value>-1.5</value>
+		</property>
+		<property name="dryLevel">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{b83c67c8-906a-4ddb-99dc-7bf4dff7dbec}" />
+</objects>
