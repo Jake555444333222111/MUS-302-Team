@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{873c060c-7d46-4ff7-aa7a-dd9e2a77a7d8}">
+		<property name="name">
+			<value>Van Gogh In-House</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{a4d27130-dc37-4fe0-96b8-da969020aa58}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{416e1592-285d-4d41-bb2d-0ccb38dfb9f1}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{73918eca-a590-42ad-b09f-25abd11b368e}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{a4d27130-dc37-4fe0-96b8-da969020aa58}">
+		<relationship name="effects">
+			<destination>{fc01fc65-9943-4be4-a990-7d24e1460f95}</destination>
+			<destination>{42a89f77-033c-48b2-acbb-7e267778f7d4}</destination>
+			<destination>{b9e78928-86a8-44d2-8fab-e747b4d4d2d8}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{416e1592-285d-4d41-bb2d-0ccb38dfb9f1}" />
+	<object class="MixerBusFader" id="{fc01fc65-9943-4be4-a990-7d24e1460f95}" />
+	<object class="MixerSend" id="{42a89f77-033c-48b2-acbb-7e267778f7d4}">
+		<property name="level">
+			<value>-31</value>
+		</property>
+		<property name="inputFormat">
+			<value>0</value>
+		</property>
+		<relationship name="mixerReturn">
+			<destination>{9f75562d-17d2-4670-b7a5-3a7fc1d29e16}</destination>
+		</relationship>
+	</object>
+	<object class="SFXReverbEffect" id="{b9e78928-86a8-44d2-8fab-e747b4d4d2d8}">
+		<property name="decayTime">
+			<value>700</value>
+		</property>
+		<property name="lateDelay">
+			<value>17</value>
+		</property>
+		<property name="diffusion">
+			<value>37</value>
+		</property>
+		<property name="density">
+			<value>45.5</value>
+		</property>
+		<property name="lowShelfGain">
+			<value>-14</value>
+		</property>
+		<property name="earlyLateMix">
+			<value>20</value>
+		</property>
+		<property name="wetLevel">
+			<value>0</value>
+		</property>
+		<property name="dryLevel">
+			<value>-25</value>
+		</property>
+	</object>
+</objects>

@@ -7638,8 +7638,8 @@ MonoBehaviour:
       Data3: -230876780
       Data4: 1870562506
     Path: event:/Van Gogh/Wine
-  minimumDelay: 45
-  maximumDelay: 47
+  minimumDelay: 35
+  maximumDelay: 35
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 20
@@ -7755,8 +7755,8 @@ MonoBehaviour:
       Data3: -588084063
       Data4: 388719907
     Path: event:/Van Gogh/Bottle Slide
-  minimumDelay: 42
-  maximumDelay: 44
+  minimumDelay: 32.5
+  maximumDelay: 34
   overrideAttenuation: 1
   overrideMinDistance: 1
   overrideMaxDistance: 20
@@ -7779,11 +7779,11 @@ MonoBehaviour:
       Data3: 654825099
       Data4: -1529935133
     Path: event:/Van Gogh/Chair Slide
-  minimumDelay: 30
-  maximumDelay: 39
+  minimumDelay: 31
+  maximumDelay: 32
   overrideAttenuation: 1
   overrideMinDistance: 1
-  overrideMaxDistance: 100
+  overrideMaxDistance: 50
 --- !u!1 &944024276
 GameObject:
   m_ObjectHideFlags: 0

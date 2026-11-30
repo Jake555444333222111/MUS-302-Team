@@ -53,7 +53,7 @@
 			<destination>{a0635257-9e3d-44f9-8217-7a8677f9edea}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{1854ef66-fb69-46c8-9c06-a36849946ad8}</destination>
+			<destination>{73918eca-a590-42ad-b09f-25abd11b368e}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{671bda53-49de-4cae-a8c5-11acd332e552}" />
@@ -95,7 +95,6 @@
 		<relationship name="sounds">
 			<destination>{9bb9514a-3170-4b21-a96b-b9143e5e2fbf}</destination>
 			<destination>{9d245ca0-e5f2-42c7-b46c-1b4574073261}</destination>
-			<destination>{33d0ce9a-f8b1-4441-801b-e948d3b696c8}</destination>
 			<destination>{80802391-51c0-4832-9def-5c4be9aa2dd0}</destination>
 			<destination>{7930902d-f4f2-4ac2-b280-a394df8393d3}</destination>
 			<destination>{e37d8cfa-5600-4d6f-bf98-97fd44f41afb}</destination>
@@ -103,6 +102,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{73886967-c206-4b17-8572-9f1702cddb4e}">
+		<property name="volume">
+			<value>-2.5</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -132,11 +134,6 @@
 	<object class="SingleSound" id="{9d245ca0-e5f2-42c7-b46c-1b4574073261}">
 		<relationship name="audioFile">
 			<destination>{b0160f94-7c92-4427-9a2e-ef6861d46b75}</destination>
-		</relationship>
-	</object>
-	<object class="SingleSound" id="{33d0ce9a-f8b1-4441-801b-e948d3b696c8}">
-		<relationship name="audioFile">
-			<destination>{21231f4d-dced-4559-9c9e-d427aeae9387}</destination>
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{80802391-51c0-4832-9def-5c4be9aa2dd0}">

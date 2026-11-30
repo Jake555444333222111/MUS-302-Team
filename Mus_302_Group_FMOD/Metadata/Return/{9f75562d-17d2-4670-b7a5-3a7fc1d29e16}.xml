@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerReturn" id="{9f75562d-17d2-4670-b7a5-3a7fc1d29e16}">
+		<property name="name">
+			<value>Van Gogh (Reverb 2)</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{ac2d6b97-deb3-475b-bb67-c8e954f35dcc}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{100cbe1e-a05a-460f-8376-a6732c18e7e6}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{873c060c-7d46-4ff7-aa7a-dd9e2a77a7d8}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{ac2d6b97-deb3-475b-bb67-c8e954f35dcc}">
+		<relationship name="effects">
+			<destination>{ce5feccb-b20b-47cc-bf26-8953d0de99dd}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{100cbe1e-a05a-460f-8376-a6732c18e7e6}" />
+	<object class="MixerBusFader" id="{ce5feccb-b20b-47cc-bf26-8953d0de99dd}" />
+</objects>

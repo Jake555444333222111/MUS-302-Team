@@ -53,7 +53,7 @@
 			<destination>{e24bb188-6836-4826-8571-9b64803c7074}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{1854ef66-fb69-46c8-9c06-a36849946ad8}</destination>
+			<destination>{73918eca-a590-42ad-b09f-25abd11b368e}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{cdb66e01-3eb5-404d-8960-825f2901465a}" />
@@ -72,6 +72,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{483774d8-7e11-45d1-b589-29996a5e0a2f}">
+		<property name="volume">
+			<value>7.5</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{6605fef6-1d77-40df-a6a1-2a71fa679d97}</destination>
 		</relationship>
@@ -103,6 +106,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{32190a94-195d-4b0b-809b-79ac79f16b02}">
+		<property name="volume">
+			<value>4</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -120,6 +126,8 @@
 		<relationship name="effects">
 			<destination>{3ee008f6-bac0-4a6c-8628-ee9a8b9551ba}</destination>
 			<destination>{0b132a25-bd76-452d-b38c-80972b6c5a92}</destination>
+			<destination>{d328873b-9a86-4a02-8720-2ce0926603a1}</destination>
+			<destination>{a74063b9-2621-4961-9d43-745df0a20830}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{c5d6c230-09bf-4f0f-8c17-7b1eb45c0176}" />
@@ -162,10 +170,28 @@
 	<object class="MixerBusEffectChain" id="{8aa89ebc-9483-4db0-bb4b-5784885bddb0}">
 		<relationship name="effects">
 			<destination>{47b53fd7-1239-4c30-9b6d-c8d4e90cea55}</destination>
+			<destination>{738c8880-237e-4476-9c3b-ec7519851fc0}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{0eee43db-880f-49a4-9777-f982ea447c6e}" />
 	<object class="MixerBusFader" id="{3ee008f6-bac0-4a6c-8628-ee9a8b9551ba}" />
 	<object class="SpatialiserEffect" id="{0b132a25-bd76-452d-b38c-80972b6c5a92}" />
+	<object class="GainEffect" id="{d328873b-9a86-4a02-8720-2ce0926603a1}" />
+	<object class="ThreeEQEffect" id="{a74063b9-2621-4961-9d43-745df0a20830}">
+		<property name="lowGain">
+			<value>10</value>
+		</property>
+		<property name="midGain">
+			<value>-20.5</value>
+		</property>
+		<property name="highGain">
+			<value>-4.5</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{47b53fd7-1239-4c30-9b6d-c8d4e90cea55}" />
+	<object class="DistortionEffect" id="{738c8880-237e-4476-9c3b-ec7519851fc0}">
+		<property name="level">
+			<value>0.349999994</value>
+		</property>
+	</object>
 </objects>
